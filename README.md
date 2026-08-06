@@ -48,6 +48,10 @@ this image** — the Bookworm base uses the
 [`rpi-usb-gadget`](https://github.com/raspberrypi/rpi-usb-gadget) scheme: the Pi
 runs a **DHCP server** and sits at a fixed **`10.12.194.1`**.
 
+> The official [wiki](https://github.com/jayofelony/pwnagotchi/wiki/Step-2-Connecting)
+> does show `pi@10.12.194.1` — but only inside the *Linux* section, so nobody
+> reading the *MacOS* section ever sees it.
+
 1. Plug the Pi's **data** micro-USB port (`USB`, not `PWR IN`) **straight into
    the Mac** — no hub/dock.
 2. Set the Mac's gadget interface to **DHCP** (one time):
