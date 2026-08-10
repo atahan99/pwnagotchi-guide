@@ -19,7 +19,7 @@ actively) captures WPA handshakes into `/home/pi/handshakes` for later cracking.
 | Display | [Waveshare 2.13″ e-Paper HAT](https://www.waveshare.com/2.13inch-e-Paper-HAT.htm) |
 | SD card | 32 GB microSD (Class 10 / A1) |
 | Case | [3D-printed pwnagotchi case](https://www.printables.com/model/210056-pwnagotchi-case) |
-| Image | `pwnagotchi-64bit-2.9.5.4` ([jayofelony](https://github.com/jayofelony/pwnagotchi/releases)) |
+| Image | `pwnagotchi-64bit-2.9.5.5` ([jayofelony](https://github.com/jayofelony/pwnagotchi/releases)) |
 | Radio | Onboard Wi-Fi (monitor mode) |
 | Host | macOS (connects over USB) |
 
@@ -111,8 +111,8 @@ more: [pwnagotchi plugins wiki](https://github.com/jayofelony/pwnagotchi/wiki).
 
 - **Modes** — pwnagotchi boots in **AUTO** (hunts handshakes on its own). Toggle
   **MANUAL** to stop and review. Set `[ai] enabled` for AI mode.
-- **Handshakes** land in `/home/pi/handshakes/` (`.pcap` files). Pull them to the
-  Mac:
+- **Handshakes** land in `/home/pi/handshakes/` (`.pcapng` files as of 2.9.5.5 —
+  bettercap now exports pcapng). Pull them to the Mac:
   ```bash
   scp 'pi@10.12.194.1:/home/pi/handshakes/*' ./handshakes/
   ```
